@@ -1,0 +1,16 @@
+app:
+  name: "Insurance Analytics Platform"
+  version: "1.0.0"
+
+data:
+  raw_path: "data/raw"
+  bronze_path: "data/bronze"
+
+quality:
+  null_threshold: 0.1 # 10% null values allowed
+  duplicate_threshold: 0.05 # 5% duplicates allowed
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  file: "logs/pipeline.log"

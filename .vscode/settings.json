@@ -1,0 +1,11 @@
+{
+  "python.defaultInterpreterPath": "${workspaceFolder}/insurance-analytics/insurance_env/Scripts/python.exe",
+  "python.analysis.extraPaths": [
+    "${workspaceFolder}/insurance-analytics",
+    "${workspaceFolder}/insurance-analytics/insurance_env/Lib/site-packages"
+  ],
+  "python.analysis.diagnosticSeverityOverrides": {
+    "reportMissingImports": "none",
+    "reportMissingModuleSource": "none"
+  }
+}
